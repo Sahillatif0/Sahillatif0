@@ -1,39 +1,38 @@
 <a href="https://sahillatif.vercel.app/">
-  <img src="assets/profile.svg" width="100%" alt="Sahil Latif — Applied AI and full-stack engineering, Karachi, Pakistan">
+  <img src="assets/profile-v2.svg" width="100%" alt="Sahil Latif — Applied AI and full-stack engineering, Karachi, Pakistan">
 </a>
 
 I'm a computer science student at **FAST-NUCES Karachi (Class of 2027)**. I like making things I can test close to home, from a timetable for my campus to speech recognition for Sindhi.
 
 [Portfolio](https://sahillatif.vercel.app/) &nbsp;·&nbsp; [Hugging Face](https://huggingface.co/sahillatif0) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/sahil-latif) &nbsp;·&nbsp; [Email](mailto:sahillatif072@gmail.com)
 
+<img src="assets/highlights-v2.svg" alt="19.97% normalized WER on FLEURS (FP16), 32,000+ timetable views in one week, four hackathon and coding podiums" width="100%">
+
 ## Selected work
 
-### Sindhi speech recognition
-**19.97% normalized WER** on all 980 Sindhi FLEURS test clips (FP16). Fine-tuned Whisper Medium with LoRA for Perso-Arabic Sindhi, then released CTranslate2 FP16 and a **738 MB INT8** CPU-friendly export. The INT8 export is separate from that benchmark result.
-
 <a href="https://github.com/Sahillatif0/sindhi-asr">
-  <img src="assets/sindhi-asr.webp" alt="Original local Sindhi ASR inference interface using the published CPU INT8 model" width="100%">
+  <img src="assets/asr-cover.svg" alt="Sindhi ASR: original local CPU INT8 inference screen" width="100%">
 </a>
 
-[Interactive demo](https://sindhi-asr-studio.vercel.app/) · [Training & evaluation](https://github.com/Sahillatif0/sindhi-asr) · [FP16 weights](https://huggingface.co/sahillatif0/whisper-medium-sindhi) · [INT8 weights](https://huggingface.co/sahillatif0/faster-whisper-medium-sindhi-int8) · [CT2 FP16](https://huggingface.co/sahillatif0/faster-whisper-medium-sindhi)
+**Sindhi ASR** · Fine-tuned Whisper Medium with LoRA for Perso-Arabic Sindhi. The FP16 evaluation reached 19.97% normalized WER on 980 FLEURS test clips; the separate INT8 export is 738 MB.
 
-### Understood
-A local-first codebase exploration and onboarding tool. Indexes Git revisions, connects answers to line-level source citations, and tracks rules across changes. Built with Next.js, FastAPI and PostgreSQL; keyword search works locally without sending code to a model provider.
+[Interactive demo](https://sindhi-asr-studio.vercel.app/) · [Training & evaluation](https://github.com/Sahillatif0/sindhi-asr) · [FP16 weights](https://huggingface.co/sahillatif0/whisper-medium-sindhi) · [INT8 weights](https://huggingface.co/sahillatif0/faster-whisper-medium-sindhi-int8) · [CT2 FP16](https://huggingface.co/sahillatif0/faster-whisper-medium-sindhi) · [Full screenshot](assets/sindhi-asr.webp)
 
 <a href="https://github.com/Sahillatif0/understood">
-  <img src="assets/understood.webp" alt="Understood local Watched Behaviors demo comparing sample booking rule revisions" width="100%">
+  <img src="assets/understood-cover.svg" alt="Understood: original local Watched Behaviors demo comparing sample booking rule revisions" width="100%">
 </a>
 
-[Source](https://github.com/Sahillatif0/understood) · [Try the local demo](https://github.com/Sahillatif0/understood/blob/main/docs/DEVELOPER_BETA.md) · [Tracked rules walkthrough](https://github.com/Sahillatif0/understood/blob/main/docs/WATCHED_BEHAVIORS.md)
+**Understood** · Git-pinned answers with line-level source citations and rule tracking across revisions. Next.js, FastAPI and PostgreSQL; keyword search runs locally.
 
-### FAST Timetable
-**32,000+ views in one week.** A campus timetable that converts hard-to-read PDF schedules into structured data and makes classes searchable by course, section, instructor and room. Previously loaded schedule data remains available offline.
+[Source](https://github.com/Sahillatif0/understood) · [Try the local demo](https://github.com/Sahillatif0/understood/blob/main/docs/DEVELOPER_BETA.md) · [Tracked rules walkthrough](https://github.com/Sahillatif0/understood/blob/main/docs/WATCHED_BEHAVIORS.md) · [Full screenshot](assets/understood.webp)
 
 <a href="https://github.com/Sahillatif0/Fast-Timetable">
-  <img src="assets/fast-timetable.webp" alt="FAST Timetable desktop application displaying the searchable weekly class schedule" width="100%">
+  <img src="assets/timetable-cover.svg" alt="FAST Timetable: original desktop application displaying a searchable weekly class schedule" width="100%">
 </a>
 
-[Source](https://github.com/Sahillatif0/Fast-Timetable) · [Project walkthrough](https://sahillatif.vercel.app/#fast-timetable)
+**FAST Timetable** · 32,000+ views in one week. PDF-to-structured-data pipeline with Google Apps Script, React search by course, section, instructor and room, and offline access to previously fetched schedules.
+
+[Source](https://github.com/Sahillatif0/Fast-Timetable) · [Project walkthrough](https://sahillatif.vercel.app/#fast-timetable) · [Full screenshot](assets/fast-timetable.webp)
 
 ### More engineering work
 
