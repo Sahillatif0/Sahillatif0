@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" width="1000" height="290" role="img" aria-labelledby="title desc">
+  <title id="title">Sahil Latif</title>
+  <desc id="desc">Applied AI and full-stack engineering. An abstract waveform leads into a source-code graph and an application grid.</desc>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" fill="none" stroke="#242823" stroke-opacity="0.09"/>
+    </pattern>
+    <clipPath id="frame"><rect x="685" y="0" width="315" height="290" rx="0"/></clipPath>
+  </defs>
+  <rect width="1000" height="290" rx="18" fill="#f6f2e8"/>
+  <path d="M680 0h302q18 0 18 18v254q0 18-18 18H680z" fill="#f4ca45"/>
+  <g clip-path="url(#frame)">
+    <rect x="680" width="320" height="290" fill="url(#grid)"/>
+    <circle cx="840" cy="142" r="111" fill="none" stroke="#222b27" stroke-opacity=".25"/>
+    <circle cx="840" cy="142" r="83" fill="none" stroke="#222b27" stroke-opacity=".25"/>
+    <path d="M697 142h286M840 14v256" stroke="#222b27" stroke-opacity=".24" stroke-dasharray="4 5"/>
+    <g fill="#27332b" stroke="#27332b" stroke-width="1.6">
+      <rect x="709" y="86" width="137" height="84" rx="12" fill="#f6f2e8"/>
+      <path d="M721 128h10l7-17 9 36 11-55 10 67 9-39 9 17 7-22 9 13h30" fill="none" stroke="#27332b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/>
+      <rect x="786" y="145" width="166" height="107" rx="12"/>
+      <path d="M798 161h142M800 175h39M800 185h28M800 195h34M800 205h23M800 215h38M800 225h31" stroke="#f6f2e8" stroke-opacity=".55" fill="none" stroke-linecap="round"/>
+      <path d="M860 185l25 14 28-25M885 199l23 25" fill="none" stroke="#f4ca45" stroke-width="1.7"/>
+      <circle cx="860" cy="185" r="4.5" fill="#f4ca45" stroke="none"/>
+      <circle cx="885" cy="199" r="6" fill="#f4ca45" stroke="none"/>
+      <circle cx="913" cy="174" r="4.5" fill="#f4ca45" stroke="none"/>
+      <circle cx="908" cy="224" r="4.5" fill="#f4ca45" stroke="none"/>
+      <rect x="857" y="35" width="111" height="94" rx="11" fill="#f6f2e8"/>
+      <path d="M869 51h86M869 64h37M914 64h42M869 77h37M914 77h42M869 90h37M914 90h42M869 103h37M914 103h42" fill="none" stroke="#27332b" stroke-opacity=".65" stroke-linecap="round"/>
+      <rect x="869" y="74" width="37" height="6" rx="3" fill="#f4ca45" stroke="none"/>
+      <rect x="914" y="100" width="42" height="6" rx="3" fill="#f4ca45" stroke="none"/>
+    </g>
+  </g>
+  <g fill="#21302a" font-family="Arial, Helvetica, sans-serif">
+    <circle cx="47" cy="45" r="5" fill="#4b6d4b"/>
+    <text x="62" y="50" font-family="monospace" font-size="16" letter-spacing="1.1">KARACHI, PAKISTAN / CS ’27</text>
+    <text x="41" y="131" font-size="73" font-weight="700" letter-spacing="-3.8">Sahil Latif</text>
+    <text x="44" y="179" font-size="28" font-weight="600" letter-spacing="-.6">Applied AI &amp; full-stack engineering</text>
+    <path d="M44 204h592" stroke="#21302a" stroke-opacity=".21"/>
+    <text x="44" y="239" font-family="monospace" font-size="18" letter-spacing=".2">Speech recognition</text>
+    <circle cx="253" cy="234" r="3" fill="#9e7f28"/>
+    <text x="269" y="239" font-family="monospace" font-size="18" letter-spacing=".2">Developer tools</text>
+    <circle cx="448" cy="234" r="3" fill="#9e7f28"/>
+    <text x="464" y="239" font-family="monospace" font-size="18" letter-spacing=".2">Web apps</text>
+  </g>
+</svg>
