@@ -19,12 +19,12 @@ I'm a computer science student at **FAST-NUCES Karachi (Class of 2027)**. I like
 [Interactive demo](https://sindhi-asr-studio.vercel.app/) · [Training & evaluation](https://github.com/Sahillatif0/sindhi-asr) · [FP16 weights](https://huggingface.co/sahillatif0/whisper-medium-sindhi) · [INT8 weights](https://huggingface.co/sahillatif0/faster-whisper-medium-sindhi-int8) · [CT2 FP16](https://huggingface.co/sahillatif0/faster-whisper-medium-sindhi) · [Full screenshot](assets/sindhi-asr.webp)
 
 <a href="https://github.com/Sahillatif0/understood">
-  <img src="assets/understood-cover.svg" alt="Understood: original local Watched Behaviors demo comparing sample booking rule revisions" width="100%">
+  <img src="assets/understood-cover.svg" alt="Understood: current light-mode Ask workspace for the sample booking rules project" width="100%">
 </a>
 
 **Understood** · Git-pinned answers with line-level source citations and rule tracking across revisions. Next.js, FastAPI and PostgreSQL; keyword search runs locally.
 
-[Source](https://github.com/Sahillatif0/understood) · [Try the local demo](https://github.com/Sahillatif0/understood/blob/main/docs/DEVELOPER_BETA.md) · [Tracked rules walkthrough](https://github.com/Sahillatif0/understood/blob/main/docs/WATCHED_BEHAVIORS.md) · [Full screenshot](assets/understood.webp)
+[Source](https://github.com/Sahillatif0/understood) · [Try the local demo](https://github.com/Sahillatif0/understood/blob/main/docs/DEVELOPER_BETA.md) · [Tracked rules walkthrough](https://github.com/Sahillatif0/understood/blob/main/docs/WATCHED_BEHAVIORS.md) · [Full screenshot](assets/understood-ask-light.png)
 
 <a href="https://github.com/Sahillatif0/Fast-Timetable">
   <img src="assets/timetable-cover.svg" alt="FAST Timetable: original desktop application displaying a searchable weekly class schedule" width="100%">
